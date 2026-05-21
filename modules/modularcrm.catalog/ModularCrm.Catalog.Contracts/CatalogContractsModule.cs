@@ -1,4 +1,5 @@
-﻿using Volo.Abp.Application;
+using ModularCrm.Ordering;
+using Volo.Abp.Application;
 using Volo.Abp.Modularity;
 using Volo.Abp.Authorization;
 using ModularCrm.Catalog.Localization;
@@ -11,6 +12,7 @@ using Volo.Abp.VirtualFileSystem;
 namespace ModularCrm.Catalog;
 
 [DependsOn(
+    typeof(OrderingModule),
     typeof(AbpDddApplicationContractsModule),
     typeof(AbpValidationModule),
     typeof(AbpAuthorizationModule)

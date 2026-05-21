@@ -12,7 +12,8 @@
   },
   "imports": {
     "ModularCrm.Ordering": {
-      "path": "../modularcrm.ordering/ModularCrm.Ordering.abpmdl"
+      "path": "../modularcrm.ordering/ModularCrm.Ordering.abpmdl",
+      "isInstalled": true
     }
   }
 }
